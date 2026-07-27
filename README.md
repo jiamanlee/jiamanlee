@@ -6,9 +6,6 @@ Product & Data Analyst (3+ yrs) building data-driven products and AI-assisted an
 
 ### Featured Projects
 
-- [2026 AI Content Creation - Ads/Short-film](https://drive.google.com/drive/folders/1Dj4JOlEelBEsp1kGZp4eyFFWQzlhw8Bg?usp=sharing)  
-  *(Seedance · Dreamnia AI · ChatGPT · CapCut · Midjourney · Runway)*
-
 - [2026 AI Business Insight Generator](https://github.com/jiamanlee/2026_AI_Business_Insight_Generator)  
   *(Python · Streamlit · LLM · KPI Analysis · Business Diagnostics · Strategic Insights)*
 
@@ -20,6 +17,9 @@ Product & Data Analyst (3+ yrs) building data-driven products and AI-assisted an
 
 - [2025 Top-of-Funnel Spend Optimization — MMM Case](https://github.com/jiamanlee/2025-Top-of-Funnel-Spend-Optimization-MMM-Case)  
   *(Excel · Marketing Mix Modeling · ROI Analysis · Regression · Revenue Forecasting)*
+
+- [2026 AI Content Creation - Ads/Short-film](https://drive.google.com/drive/folders/1Dj4JOlEelBEsp1kGZp4eyFFWQzlhw8Bg?usp=sharing)  
+  *(Seedance · Dreamnia AI · ChatGPT · CapCut · Midjourney · Runway)*
 
 ---
 
