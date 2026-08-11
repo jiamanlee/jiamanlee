@@ -49,7 +49,7 @@ Product & Data Analyst (3+ yrs) building data-driven products and AI-assisted an
   </a>
 </p>
 
-- **180+ problems solved**, focus on **SQL & Pandas**
+- **200+ problems solved**, focus on **SQL & Pandas**
 - Emphasis on analytical problem solving & data pipelines
 
 ---
@@ -72,6 +72,6 @@ LinkedIn
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/jiaman-li/)
 
 Resume  
-[![Resume](https://img.shields.io/badge/Resume-Google%20Doc-green?style=flat-square)](https://docs.google.com/document/d/1t3STLmNfHkiKTXXvnsPePgBZ_cu-WaF3Pzz0LSh7ZUM/edit?usp=sharing)
+[![Resume](https://docs.google.com/document/d/1Qtg9sLyzhcAlWfsX0EfGxdy5EPyrbGQgVsacLdFrEUU/edit?usp=sharing)
 
-*(Latest update: Mar 2026)*
+*(Latest update: Aug 2026)*
