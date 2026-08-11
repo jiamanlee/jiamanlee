@@ -72,6 +72,6 @@ LinkedIn
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/jiaman-li/)
 
 Resume  
-[![Resume](https://docs.google.com/document/d/1Qtg9sLyzhcAlWfsX0EfGxdy5EPyrbGQgVsacLdFrEUU/edit?usp=sharing)
+[![Resume](https://img.shields.io/badge/Resume-PDF-blue?style=flat-square)](https://docs.google.com/document/d/1Qtg9sLyzhcAlWfsX0EfGxdy5EPyrbGQgVsacLdFrEUU/edit?usp=sharing)
 
 *(Latest update: Aug 2026)*
