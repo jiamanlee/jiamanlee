@@ -65,13 +65,7 @@ Product & Data Analyst (3+ yrs) building data-driven products and AI-assisted an
 
 ### Connect With Me
 
-Website  
-[![Website](https://img.shields.io/badge/Website-blue?style=flat-square)](https://jl5744.wixsite.com/my-site)
-
 LinkedIn  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/jiaman-li/)
-
-Resume  
-[![Resume](https://img.shields.io/badge/Resume-PDF-blue?style=flat-square)](https://docs.google.com/document/d/1Qtg9sLyzhcAlWfsX0EfGxdy5EPyrbGQgVsacLdFrEUU/edit?usp=sharing)
 
 *(Latest update: Aug 2026)*
